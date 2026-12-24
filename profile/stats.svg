@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Mis Stats!, Rank: B</title>
-        <desc id="descId">Total Commits  : 1462, Total PRs: 141, Total PRs Merged: 138, Total PRs Reviewed: 65, PRs Commented: 66, PRs Reviewed: 64</desc>
+        <title id="titleId">Mis Stats!, Rank: B+</title>
+        <desc id="descId">Total Commits  : 1501, Total PRs: 147, Total PRs Merged: 144, Total PRs Reviewed: 65, PRs Commented: 66, PRs Reviewed: 64</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 126.49517023387078;
+        stroke-dashoffset: 125.3795045049019;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          B
+          B+
         </text>
       
         </g>
@@ -184,7 +184,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >141</text>
+      >147</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs_merged"
-      >138</text>
+      >144</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
